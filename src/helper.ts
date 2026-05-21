@@ -1,7 +1,7 @@
 import Colors from "./constant/colors"
 export const checkPasswordStrength = (
     password: string
-) => {
+): { label: string; color: string; width: `${number}%` } => {
 
     if (password.length < 6) {
         return {
